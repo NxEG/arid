@@ -1,0 +1,13 @@
+{
+  "name": "عارض — فتح ملفات xlsx وCSV",
+  "short_name": "عارض",
+  "description": "افتح ملفات xlsx وcsv على جهازك: جدول وبحث وتصدير، بدون رفع.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F6F4",
+  "theme_color": "#12433A",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

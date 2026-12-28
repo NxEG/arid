@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الترخيص — عارض</title><link rel="stylesheet" href="styles.css">
+<style>.lic{white-space:pre-wrap;font-size:12px;line-height:1.55;background:#F7FAFC;border:1px solid var(--line);border-radius:10px;padding:12px;direction:ltr;text-align:left;overflow-wrap:anywhere}</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div><h1>الترخيص</h1><p class="sub">عارض · مكوّنات مفتوحة المصدر</p></div></div></header>
+<main class="wrap" style="grid-template-columns:minmax(0,1fr)">
+  <section class="card">
+    <h2 style="font-size:15px;margin:0 0 8px">التطبيق</h2>
+    <p>كود التطبيق (index.html · styles.css · app.js · sw.js · icon.svg) — <strong>MIT © 2026 NxEG</strong>.</p>
+
+    <h2 style="font-size:15px;margin:18px 0 8px">read-excel-file — 9.3.32 (نسخة مقفولة)</h2>
+    <p>MIT © 2018 catamphetamine · المصدر: <a href="https://github.com/catamphetamine/read-excel-file" rel="noopener">github.com/catamphetamine/read-excel-file</a> · الملف المستخدم: <code>vendor/read-excel-file.min.js</code> من الحزمة الرسمية على npm بدون تعديل.</p>
+    <p><strong>فحص الثغرات وقت البناء (٢٠٢٦/١٢/٢٨):</strong> شغّلنا <code>check_cve.py</code> — وبيشغّل جواه <code>npm audit</code> على حزمة مقفولة فى مجلد مؤقت — النتيجة: <strong>total=0</strong> (صفر ثغرات معروفة على <code>read-excel-file@9.3.32</code>). أى CVE جديد على النسخة المقفولة ⇒ البناء بيفشل ومش بننشر.</p>
+    <p><strong>ليه مش SheetJS:</strong> النسخة القديمة <code>xlsx@0.18.5</code> كان عليها تحذيرين أمنيين مرتفعين (CVE-2023-30533 prototype pollution، CVE-2024-22363 ReDoS) والنسخ المصلَّحة مش متاحة على npm. اتغيّرت المكتبة قبل النشر، والثمن إن <strong>ملفات xls القديمة مش مدعومة</strong> — والصفحة بتقول ده للمستخدم.</p>
+    <div class="lic">MIT License
+
+Copyright (c) 2018 gitlab.com/catamphetamine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</div>
+
+    <h2 style="font-size:15px;margin:18px 0 8px">خط Cairo — 3.130 (Google Fonts)</h2>
+    <p>SIL Open Font License 1.1 · الملفات <code>fonts/cairo-400.woff2</code> · <code>600</code> · <code>700</code> بدون تعديل · النص الكامل فى <code>fonts/OFL.txt</code>.</p>
+    <p><a href="./">رجوع للتطبيق</a></p>
+  </section>
+</main>
+</body></html>
