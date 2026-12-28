@@ -29,12 +29,25 @@ for rel in assets():
     h.update(open(os.path.join(d, rel), 'rb').read())
 V = h.hexdigest()[:8]
 
+# كل ملف .css/.js التطبيق بيخدمه (مش قايمة بإيد) — أى حاجة تحت vendor/ بتاخد الـstamp أوتوماتيك
+served = []
+for dp, dn, fn in os.walk(d):
+    dn[:] = [x for x in dn if x not in SKIP_DIRS]
+    for f in fn:
+        rel = os.path.relpath(os.path.join(dp, f), d).replace(os.sep, '/')
+        if rel.endswith(('.css', '.js')):
+            served.append(rel)
+served.sort()
+
 pages = [f for f in sorted(os.listdir(d)) if f.endswith('.html')]
 for page in pages:
     p = os.path.join(d, page)
     s = open(p, encoding='utf-8').read()
-    s = re.sub(r'(href="(?:styles\.css|manifest\.webmanifest))(?:\?v=[0-9a-f]+)?"', r'\1?v=' + V + '"', s)
-    s = re.sub(r'(src="app\.js)(?:\?v=[0-9a-f]+)?"', r'\1?v=' + V + '"', s)
+    for a in served:
+        s = re.sub(r'((?:href|src)=")' + re.escape(a) + r'(?![^"]*\?v=)(")',
+                   lambda m, a=a: m.group(1) + a + '?v=' + V + m.group(2), s)
+        s = re.sub(r'((?:href|src)=")' + re.escape(a) + r'\?v=[0-9a-f]+(")',
+                   lambda m, a=a: m.group(1) + a + '?v=' + V + m.group(2), s)
     s = re.sub(r"register\('sw\.js(?:\?v=[0-9a-f]+)?'\)", "register('sw.js?v=" + V + "')", s)
     open(p, 'w', encoding='utf-8').write(s)
 
