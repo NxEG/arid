@@ -216,8 +216,4 @@
              shown: $('grid').tBodies[0].rows.length, filtered: !!filter, file: fileName,
              sheets: sheets.length, sheet: sheets[curSheet] ? sheets[curSheet].name : '' };
   };
-
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
-  }
 })();
