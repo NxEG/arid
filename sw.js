@@ -1,5 +1,5 @@
 /* عارض — service worker: أوفلاين بعد أول فتح + تنقّل network-first */
-var CACHE = 'arid-v4';
+var CACHE = 'arid-v5';
 /* الأصول + index.html كنسخة أوفلاين بس — التنقّل نفسه network-first، فالنسخة دى بتتحدّث مع كل فتح ناجح. */
 var FILES = ['index.html', 'styles.css', 'app.js', 'vendor/read-excel-file.min.js',
   'fonts/cairo-400.woff2', 'fonts/cairo-600.woff2', 'fonts/cairo-700.woff2',
